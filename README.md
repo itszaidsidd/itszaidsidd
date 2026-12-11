@@ -78,7 +78,7 @@
 
 ### 🔗 Project Repositories
 
-- [Smart Contact Manager](ADD_SMART_CONTACT_MANAGER_REPOSITORY_URL)
+- [Smart Contact Manager](https://github.com/itszaidsidd/smartcontact)
 - [Interactive E-Learning Platform](https://github.com/itszaidsidd/Knowledge-Zone-an-E-Learning-Plateform)
 - [Online Book Store](https://github.com/itszaidsidd/onlinebookstore)
 - [Real-Time Chat Application](https://github.com/itszaidsidd/Chatting-Application)
